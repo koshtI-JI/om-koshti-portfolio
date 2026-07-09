@@ -19,10 +19,12 @@ const Contact = lazy(() => import('../components/sections/Contact').then(module 
 
 // Let's create a minimal Projects section to redirect to the new page
 import { ArrowRight, Code2 } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { useNavigate } from 'react-router-dom';
 import { MagneticButton } from '../components/ui/MagneticButton';
 
 function ProjectsPreview() {
+  const navigate = useNavigate();
+
   return (
     <section id="projects" className="py-32 relative overflow-hidden">
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-[var(--brand)]/5 blur-[120px] rounded-full pointer-events-none" aria-hidden="true" />
@@ -47,18 +49,21 @@ function ProjectsPreview() {
           </p>
         </motion.div>
         
-        <Link to="/projects" className="group">
+        <div className="group">
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
           >
-            <MagneticButton className="btn-primary px-10 py-5 text-lg flex items-center gap-4 rounded-full font-medium shadow-[0_0_30px_rgba(var(--brand-rgb),0.2)] hover:shadow-[0_0_50px_rgba(var(--brand-rgb),0.4)] transition-shadow duration-500">
+            <MagneticButton 
+              onClick={() => navigate('/projects')}
+              className="btn-primary px-10 py-5 text-lg flex items-center gap-4 rounded-full font-medium shadow-[0_0_30px_rgba(var(--brand-rgb),0.2)] hover:shadow-[0_0_50px_rgba(var(--brand-rgb),0.4)] transition-shadow duration-500"
+            >
               <Code2 className="w-6 h-6" /> Explore Case Studies <ArrowRight className="w-6 h-6 transform group-hover:translate-x-2 transition-transform duration-300" />
             </MagneticButton>
           </motion.div>
-        </Link>
+        </div>
       </div>
     </section>
   );

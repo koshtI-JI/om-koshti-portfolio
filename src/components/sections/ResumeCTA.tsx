@@ -26,10 +26,8 @@ export function ResumeCTA() {
             </p>
             
             <div className="flex flex-wrap gap-4 pt-4">
-              <a href="#contact" aria-label="Navigate to contact section">
-                <button className="px-8 py-4 bg-white text-blue-700 rounded-full font-medium hover:scale-105 transition-transform flex items-center gap-2 shadow-xl hover:shadow-2xl">
-                  Let's Discuss Your Project
-                </button>
+              <a href="#contact" className="px-8 py-4 bg-white text-blue-700 rounded-full font-medium hover:scale-105 transition-transform flex items-center gap-2 shadow-xl hover:shadow-2xl focus:ring-2 focus:ring-white focus:outline-none">
+                Let's Discuss Your Project
               </a>
             </div>
           </motion.div>
@@ -48,11 +46,12 @@ export function ResumeCTA() {
                 <h3 className="text-xl font-display font-bold text-white mb-2">Resume Overview</h3>
                 <p className="text-white/70 text-sm">Download my complete resume (PDF) including full work history, education, and technical skills.</p>
               </div>
-              <a href="https://drive.google.com/file/d/1E0waKORbB1dOhZ45ZarivWAf5ad7FSCU/view?usp=drive_link" target="_blank" rel="noopener noreferrer" className="block">
-                <MagneticButton className="w-full bg-white/20 hover:bg-white/30 text-white px-6 py-3 rounded-full flex items-center justify-center gap-2 font-medium transition-colors border border-white/10 shadow-lg">
-                  <ExternalLink className="w-4 h-4" aria-hidden="true" /> View Resume
-                </MagneticButton>
-              </a>
+              <MagneticButton 
+                onClick={() => window.open('https://drive.google.com/file/d/1E0waKORbB1dOhZ45ZarivWAf5ad7FSCU/view?usp=drive_link', '_blank', 'noopener,noreferrer')}
+                className="w-full bg-white/20 hover:bg-white/30 text-white px-6 py-3 rounded-full flex items-center justify-center gap-2 font-medium transition-colors border border-white/10 shadow-lg focus:ring-2 focus:ring-white focus:outline-none"
+              >
+                <ExternalLink className="w-4 h-4" aria-hidden="true" /> View Resume
+              </MagneticButton>
             </div>
           </motion.div>
         </div>

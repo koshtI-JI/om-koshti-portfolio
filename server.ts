@@ -13,7 +13,7 @@ async function startServer() {
   // We customize CSP to allow external fonts and images used in the portfolio
   app.use(
     helmet({
-      contentSecurityPolicy: {
+      contentSecurityPolicy: process.env.NODE_ENV === "production" ? {
         directives: {
           defaultSrc: ["'self'"],
           scriptSrc: ["'self'", "'unsafe-inline'", "'unsafe-eval'"], // Required for Vite/React dev and inline scripts
@@ -23,7 +23,7 @@ async function startServer() {
           connectSrc: ["'self'", "ws:", "wss:"], // Allows websocket connection
           frameAncestors: ["*"], // Allow embedding in AI Studio iframe
         },
-      },
+      } : false,
       crossOriginEmbedderPolicy: false,
       crossOriginResourcePolicy: false,
       xFrameOptions: false, // Disable X-Frame-Options to allow embedding
@@ -45,7 +45,7 @@ async function startServer() {
     standardHeaders: true,
     legacyHeaders: false,
   });
-  app.use(limiter);
+  app.use("/api", limiter);
 
   // Parse JSON payloads (if any future API needs it)
   app.use(express.json());

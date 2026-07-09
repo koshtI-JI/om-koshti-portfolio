@@ -38,7 +38,7 @@ export function About() {
             </div>
           </div>
           
-          <div className="md:w-1/2 grid grid-cols-2 gap-4">
+          <div className="md:w-1/2 grid grid-cols-1 sm:grid-cols-2 gap-4">
             {HIGHLIGHTS.map((stat, i) => (
               <motion.div
                 key={stat.label}
@@ -46,7 +46,7 @@ export function About() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.1 }}
-                className="card-base p-8 rounded-2xl flex flex-col justify-center items-start gap-6"
+                className="card-base p-6 sm:p-8 rounded-2xl flex flex-col justify-center items-start gap-4 sm:gap-6"
               >
                 <stat.icon className="w-10 h-10 text-[var(--brand)] icon-glow" />
                 <div>

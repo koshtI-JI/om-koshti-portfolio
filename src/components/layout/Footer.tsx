@@ -14,9 +14,16 @@ export function Footer() {
           </Link>
         </div>
 
-        <div className="text-[var(--text-muted)] text-sm text-center md:text-left">
-          &copy; {currentYear} Om Koshti. All rights reserved. <br/>
-          Crafted with React, TypeScript & Tailwind CSS.
+        <div className="flex flex-col md:flex-row items-center gap-4 text-[var(--text-muted)] text-sm text-center md:text-left">
+          <div>
+            &copy; {currentYear} Om Koshti. All rights reserved. <br/>
+            Crafted with React, TypeScript & Tailwind CSS.
+          </div>
+          <div className="flex items-center gap-3 md:ml-4 md:border-l md:border-[var(--border)] md:pl-4">
+            <Link to="/privacy-policy" className="hover:text-[var(--text-primary)] hover:underline transition-colors focus:ring-2 focus:ring-brand focus:outline-none rounded-sm">Privacy Policy</Link>
+            <span aria-hidden="true">•</span>
+            <Link to="/terms" className="hover:text-[var(--text-primary)] hover:underline transition-colors focus:ring-2 focus:ring-brand focus:outline-none rounded-sm">Terms & Conditions</Link>
+          </div>
         </div>
 
         <div className="flex items-center gap-4">

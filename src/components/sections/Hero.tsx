@@ -40,7 +40,7 @@ export function Hero() {
       >
         
         {/* Left Content */}
-        <div className="flex flex-col items-start space-y-6">
+        <div className="flex flex-col items-center lg:items-start space-y-6 text-center lg:text-left order-last lg:order-first">
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -104,18 +104,20 @@ export function Hero() {
         </div>
 
         {/* Right Content - Abstract Visuals & Avatar */}
-        <div className="relative h-[500px] hidden lg:flex items-center justify-center">
+        <div className="relative h-[320px] sm:h-[450px] lg:h-[500px] flex items-center justify-center w-full mb-8 lg:mb-0 order-first lg:order-last mt-4 lg:mt-0">
           {/* Main central element (Avatar) */}
           <motion.div
             initial={{ scale: 0.8, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             transition={{ duration: 1, type: "spring" }}
-            className="w-72 h-72 rounded-full flex items-center justify-center shadow-[0_0_50px_rgba(59,130,246,0.3)] border-4 border-[var(--border)] relative z-10 overflow-hidden group bg-[var(--card)]"
+            className="w-48 h-48 sm:w-60 sm:h-60 lg:w-72 lg:h-72 rounded-full flex items-center justify-center shadow-[0_0_50px_rgba(59,130,246,0.3)] border-4 border-[var(--border)] relative z-10 overflow-hidden group bg-[var(--card)] mx-auto"
           >
              <div className="absolute inset-0 bg-gradient-to-tr from-[var(--brand)]/20 to-purple-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-20 mix-blend-overlay pointer-events-none"></div>
              <img 
                src="https://avatars.githubusercontent.com/koshtI-JI" 
                alt="Om Koshti" 
+               fetchPriority="high"
+               decoding="async"
                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale-[20%] group-hover:grayscale-0 relative z-10"
              />
           </motion.div>
@@ -124,7 +126,7 @@ export function Hero() {
           <motion.div 
             animate={{ rotate: 360 }}
             transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-            className="absolute inset-0 z-20 flex items-center justify-center pointer-events-none"
+            className="absolute inset-0 z-20 flex items-center justify-center pointer-events-none scale-75 sm:scale-90 lg:scale-100"
           >
             <motion.div 
               style={{ rotate: -360 }} // Counter-rotate so content stays upright

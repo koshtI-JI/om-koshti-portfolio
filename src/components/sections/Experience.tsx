@@ -45,8 +45,19 @@ export function Experience() {
                 <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4 gap-4">
                   <div className="flex items-center gap-4">
                     {item.logo && (
-                      <div className="w-12 h-12 rounded-lg overflow-hidden border border-[var(--border)] shrink-0 shadow-sm bg-[var(--bg)] flex items-center justify-center">
-                        <img src={item.logo} alt={item.company} className="w-full h-full object-contain" />
+                      <div className="w-12 h-12 rounded-lg overflow-hidden border border-[var(--border)] shrink-0 shadow-sm bg-white dark:bg-[var(--card)] flex items-center justify-center relative group-logo">
+                        <div className="absolute inset-0 flex items-center justify-center font-bold text-xl text-[var(--text-muted)] bg-[var(--muted)] z-0">
+                          {item.company.charAt(0)}
+                        </div>
+                        <img 
+                          src={item.logo} 
+                          alt={item.company} 
+                          loading="lazy"
+                          className="w-full h-full object-contain p-1 z-10 bg-white dark:bg-transparent relative" 
+                          onError={(e) => {
+                            e.currentTarget.style.opacity = '0';
+                          }}
+                        />
                       </div>
                     )}
                     <div>

@@ -18,48 +18,50 @@ const ProjectModal = ({ project, onClose }: { project: typeof PROJECTS[0], onClo
         className="fixed inset-0 z-[99998] bg-black/80 backdrop-blur-2xl"
       />
       
-      <div className="fixed inset-0 z-[99999] pointer-events-none flex items-center justify-center p-2 sm:p-4 md:p-8 lg:p-12">
+      <div className="fixed inset-0 z-[99999] pointer-events-none flex items-center justify-center p-4 sm:p-6 md:p-8 lg:p-12">
         <motion.div
           layoutId={`project-card-${project.id}`}
-          className="w-full max-w-7xl h-[95vh] md:h-[90vh] bg-[var(--bg)] rounded-3xl md:rounded-[3rem] overflow-hidden pointer-events-auto flex flex-col relative border border-[var(--border)] shadow-[0_0_100px_rgba(0,0,0,0.3)]"
+          className="w-full max-w-7xl h-[85vh] sm:h-[90vh] md:h-[90vh] glass rounded-[2rem] sm:rounded-[2.5rem] md:rounded-[3rem] overflow-hidden pointer-events-auto flex flex-col relative shadow-[0_0_50px_rgba(0,0,0,0.5)]"
         >
           <button
             onClick={onClose}
-            className="absolute top-4 right-4 md:top-8 md:right-8 z-50 p-3 md:p-4 rounded-full bg-black/20 hover:bg-black/40 text-white backdrop-blur-xl border border-white/20 transition-all duration-300 hover:scale-110 shadow-2xl"
+            aria-label="Close Project Modal"
+            className="absolute top-4 right-4 md:top-8 md:right-8 z-50 p-3 md:p-4 rounded-full glass hover:bg-[var(--muted)] text-[var(--text-primary)] transition-all duration-300 hover:scale-110 shadow-2xl focus:ring-2 focus:ring-brand focus:outline-none"
           >
             <X className="w-5 h-5 md:w-6 md:h-6" />
           </button>
 
-          <div className="overflow-y-auto w-full h-full">
+          <div className="overflow-y-auto w-full h-full pb-8 sm:pb-0">
             {/* Hero Image */}
-            <div className="w-full h-[40vh] md:h-[50vh] lg:h-[65vh] relative overflow-hidden">
+            <div className="w-full h-[35vh] sm:h-[40vh] md:h-[50vh] lg:h-[65vh] relative overflow-hidden shrink-0">
               <motion.img 
                 layoutId={`project-image-${project.id}`}
                 src={project.image} 
                 alt={project.title}
+                loading="lazy"
                 className="w-full h-full object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[var(--bg)] via-[var(--bg)]/40 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[var(--glass-bg)] via-[var(--glass-bg)]/80 to-transparent sm:via-[var(--glass-bg)]/40 backdrop-blur-[2px]" />
               
-              <div className="absolute bottom-0 left-0 p-8 md:p-12 max-w-4xl z-10">
-                <motion.div layoutId={`project-meta-${project.id}`} className="mb-4">
-                  <span className="text-[var(--brand)] font-medium text-sm tracking-widest uppercase bg-[var(--bg)]/50 backdrop-blur-md px-4 py-2 rounded-full border border-[var(--border)]">
-                    {project.category} {project.role && <span className="text-[var(--text-muted)]">• {project.role}</span>}
+              <div className="absolute bottom-0 left-0 p-6 md:p-12 w-full max-w-4xl z-10">
+                <motion.div layoutId={`project-meta-${project.id}`} className="mb-3 md:mb-4">
+                  <span className="text-[var(--brand)] font-medium text-xs md:text-sm tracking-widest uppercase bg-[var(--bg)]/80 backdrop-blur-md px-3 py-1.5 md:px-4 md:py-2 rounded-full border border-[var(--border)] inline-block">
+                    {project.category} {project.role && <span className="text-[var(--text-muted)] hidden sm:inline">• {project.role}</span>}
                   </span>
                 </motion.div>
-                <motion.h3 layoutId={`project-title-${project.id}`} className="text-4xl md:text-5xl lg:text-7xl font-display font-bold mb-8">
+                <motion.h3 layoutId={`project-title-${project.id}`} className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-display font-bold mb-4 sm:mb-6 md:mb-8 text-white drop-shadow-md">
                   {project.title}
                 </motion.h3>
                 
-                <div className="flex flex-wrap gap-4">
-                  <a href={project.demo} target="_blank" rel="noopener noreferrer">
-                    <MagneticButton type="button" className="btn-primary px-8 py-4 rounded-full flex items-center gap-2 font-medium text-white shadow-lg">
-                      Live Preview <ExternalLink className="w-5 h-5" />
+                <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 mt-2 sm:mt-0">
+                  <a href={project.demo} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
+                    <MagneticButton type="button" className="btn-primary w-full sm:w-auto px-6 py-3.5 sm:px-8 sm:py-4 rounded-full flex items-center justify-center gap-2 font-medium text-white shadow-lg text-sm sm:text-base">
+                      Live Preview <ExternalLink className="w-4 h-4 sm:w-5 sm:h-5" />
                     </MagneticButton>
                   </a>
-                  <a href={project.github} target="_blank" rel="noopener noreferrer">
-                    <MagneticButton type="button" className="btn-secondary bg-[var(--card)] px-8 py-4 rounded-full flex items-center gap-2 font-medium border border-[var(--border)] shadow-lg">
-                      Source Code <Github className="w-5 h-5" />
+                  <a href={project.github} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
+                    <MagneticButton type="button" className="btn-secondary w-full sm:w-auto px-6 py-3.5 sm:px-8 sm:py-4 rounded-full flex items-center justify-center gap-2 font-medium shadow-lg text-sm sm:text-base">
+                      Source Code <Github className="w-4 h-4 sm:w-5 sm:h-5" />
                     </MagneticButton>
                   </a>
                 </div>
@@ -67,7 +69,7 @@ const ProjectModal = ({ project, onClose }: { project: typeof PROJECTS[0], onClo
             </div>
 
             {/* Details Content */}
-            <div className="p-8 md:p-12 lg:p-16 grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-24">
+            <div className="p-6 sm:p-8 md:p-12 lg:p-16 grid grid-cols-1 lg:grid-cols-3 gap-8 sm:gap-12 lg:gap-24">
               <div className="lg:col-span-2 space-y-12">
                 <div>
                   <h4 className="text-xl font-display font-bold mb-4">Overview</h4>
@@ -238,6 +240,7 @@ export function Projects() {
                   layoutId={`project-image-${project.id}`}
                   src={project.image} 
                   alt={project.title}
+                  loading="lazy"
                   className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-[1.5s] ease-[0.16,1,0.3,1]"
                 />
                 

@@ -87,7 +87,7 @@ export const PROJECTS = [
     solution: "Implemented strict code splitting, optimized asset loading, and used hardware-accelerated CSS properties for motion.",
     result: "Achieved 98+ scores across Performance, Accessibility, Best Practices, and SEO. The site loads interactively in under 1.2s on mobile connections.",
     lessonsLearned: "Learned that micro-interactions and spacing often matter more than complex visuals. Discovered effective techniques for deferring non-critical CSS and JS to maximize initial paint speeds.",
-    image: "/portfolio-preview.png",
+    image: "https://images.unsplash.com/photo-1618477388954-7852f32655cb?q=80&w=2070&auto=format&fit=crop",
     tech: ["React", "TypeScript", "Tailwind CSS", "Framer Motion"],
     github: "https://github.com/koshtI-JI",
     demo: "#",

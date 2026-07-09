@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { Code2, Github, CheckCircle2, MonitorSmartphone, Zap, BrainCircuit, Users } from 'lucide-react';
+import { Code2, Github, CheckCircle2, MonitorSmartphone, Zap, BrainCircuit, Users, ExternalLink } from 'lucide-react';
 
 const REASONS = [
   { name: 'Clean Code Architecture', icon: Code2 },
@@ -74,13 +74,16 @@ export function CodingProfiles() {
             viewport={{ once: true }}
             className="card-base p-6"
           >
-            <div className="flex items-center gap-3 mb-6 pb-6 border-b border-[var(--border)]">
-              <Github className="w-8 h-8" />
+            <a href="https://github.com/koshtI-JI" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 mb-6 pb-6 border-b border-[var(--border)] group focus:ring-2 focus:ring-brand focus:outline-none rounded-lg p-2 -ml-2 hover:bg-[var(--muted)] transition-colors cursor-pointer">
+              <Github className="w-8 h-8 group-hover:text-[var(--brand)] transition-colors" />
               <div>
-                <h4 className="font-bold text-lg">koshtI-JI</h4>
+                <h4 className="font-bold text-lg flex items-center gap-2 group-hover:text-[var(--brand)] transition-colors">
+                  koshtI-JI
+                  <ExternalLink className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity" />
+                </h4>
                 <p className="text-[var(--text-muted)] text-sm">Open Source Contributions</p>
               </div>
-            </div>
+            </a>
             
             <div className="grid grid-cols-2 gap-4 text-center">
               <div>
