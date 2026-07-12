@@ -84,6 +84,9 @@ I'm always open to discussing product design work, freelance, or full-time oppor
 ---
 ## 📸 Portfolio Preview
 
+🌐 Live Demo:
+https://om-koshti-portfolio.vercel.app
+
 ### 🏠 Home
 
 <img width="1914" height="925" alt="Screenshot 2026-07-12 211101" src="https://github.com/user-attachments/assets/2d584802-2b7e-4b55-af8c-c8924c359097" />
