@@ -82,4 +82,26 @@ I'm always open to discussing product design work, freelance, or full-time oppor
 - **Inquiry Form**: [Fill out Google Form](https://forms.gle/V6o3dzUpqHRoS61G6)
 
 ---
+## 📸 Portfolio Preview
+
+### 🏠 Home
+
+<img width="1914" height="925" alt="Screenshot 2026-07-12 211101" src="https://github.com/user-attachments/assets/2d584802-2b7e-4b55-af8c-c8924c359097" />
+
+
+### 💼 Projects
+
+<img width="1919" height="923" alt="Screenshot 2026-07-12 211243" src="https://github.com/user-attachments/assets/71ee75c6-3d95-4622-b24e-c069dfdecc6b" />
+
+
+### ⚡ Skills
+
+<img width="1919" height="905" alt="Screenshot 2026-07-12 211138" src="https://github.com/user-attachments/assets/13c78962-2121-4efd-8a9b-3b1ba5c6b0ec" />
+
+
+### ⚙️ Engineering Process
+
+<img width="1919" height="921" alt="Screenshot 2026-07-12 211213" src="https://github.com/user-attachments/assets/a0f0716f-259c-4fdb-b9de-d1b017a18143" />
+
+
 *Designed & Built by Om Koshti*
