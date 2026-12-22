@@ -44,7 +44,7 @@ export function Services() {
           viewport={{ once: true }}
           className="text-center max-w-2xl mx-auto mb-16 space-y-4"
         >
-          <h3 className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">Capabilities</h3>
+          <p className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">Capabilities</p>
           <h2 className="text-3xl md:text-5xl font-display font-bold">Core Competencies</h2>
           <p className="text-[var(--text-muted)] text-lg">
             Delivering high-quality frontend solutions tailored to modern web standards.

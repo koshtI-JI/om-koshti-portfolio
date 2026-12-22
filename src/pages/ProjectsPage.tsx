@@ -6,8 +6,11 @@ import { Projects } from '../components/sections/Projects';
 
 export function ProjectsPage() {
   useEffect(() => {
-    // Force body scroll to top on mount
     window.scrollTo(0, 0);
+    document.title = 'Projects | Om Koshti — SAP ABAP & React.js Developer';
+    return () => {
+      document.title = 'Om Koshti | SAP ABAP & React.js Developer in Jabalpur';
+    };
   }, []);
 
   return (
@@ -29,7 +32,7 @@ export function ProjectsPage() {
       </div>
       
       {/* Include the original Projects component, but you can also add more upcoming projects here */}
-      <Projects />
+      <Projects asPageHeading />
       
       {/* Upcoming Projects Section */}
       <section className="py-24 bg-[var(--muted)]/20 border-t border-[var(--border)] relative overflow-hidden">
@@ -40,7 +43,7 @@ export function ProjectsPage() {
             viewport={{ once: true }}
             className="mb-16 space-y-4 text-center"
           >
-            <h3 className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">What's Next</h3>
+            <p className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">What's Next</p>
             <h2 className="text-3xl md:text-5xl font-display font-bold">Upcoming Projects</h2>
           </motion.div>
           

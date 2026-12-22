@@ -40,7 +40,7 @@ function ProjectsPreview() {
         >
           <div className="inline-flex items-center gap-3">
             <span className="w-8 h-[1px] bg-[var(--brand)] inline-block"></span>
-            <h3 className="text-[var(--brand)] font-bold tracking-widest text-xs uppercase">Selected Work</h3>
+            <p className="text-[var(--brand)] font-bold tracking-widest text-xs uppercase">Selected Work</p>
             <span className="w-8 h-[1px] bg-[var(--brand)] inline-block"></span>
           </div>
           <h2 className="text-4xl md:text-6xl lg:text-7xl font-display font-bold leading-tight">Featured Projects</h2>

@@ -3,10 +3,10 @@ import { AnimatedText } from '../ui/AnimatedText';
 import { Code, MapPin, Sparkles, BrainCircuit } from 'lucide-react';
 
 const HIGHLIGHTS = [
-  { label: 'Core Stack', value: 'React Ecosystem', icon: Code },
-  { label: 'Workflow', value: 'AI-Accelerated', icon: BrainCircuit },
-  { label: 'Code Quality', value: 'Production-Ready', icon: Sparkles },
-  { label: 'Location', value: 'Jabalpur, India', icon: MapPin },
+  { label: 'Enterprise Stack', value: 'SAP ABAP', icon: Code },
+  { label: 'Web Stack', value: 'React & Node.js', icon: BrainCircuit },
+  { label: 'Education', value: 'B.Tech CSE 2025', icon: Sparkles },
+  { label: 'Location', value: 'Jabalpur, MP, India', icon: MapPin },
 ];
 
 export function About() {
@@ -21,19 +21,19 @@ export function About() {
               viewport={{ once: true }}
               className="space-y-2"
             >
-              <h3 className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">About Me</h3>
+              <p className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">About Me</p>
               <h2 className="text-3xl md:text-5xl font-display font-bold">Engineering interfaces that scale.</h2>
             </motion.div>
             
             <div className="space-y-4 text-[var(--text-muted)] leading-relaxed text-lg">
               <p>
-                I am a Frontend Developer focused on building robust, maintainable applications within the React ecosystem. I prioritize clean architecture, type safety, and responsive design.
+                I am Om Koshti, a 2025 B.Tech graduate in Computer Science &amp; Engineering based in Jabalpur, Madhya Pradesh, India. My core focus is SAP ABAP development—working across the Data Dictionary (SE11), ALV Reports (SE38), Module Pool programming (SE80), Table Maintenance Generators (TMG), and troubleshooting with the ABAP Debugger.
               </p>
               <p>
-                What sets my workflow apart is my integration of AI Prompt Engineering. I utilize advanced AI tools to rapidly prototype layouts, automate boilerplate, and explore complex architectural solutions. I treat AI as a powerful compiler for thought—allowing me to ship high-quality code faster while maintaining strict engineering standards.
+                Alongside enterprise SAP systems, I work as a web developer building fast, responsive interfaces with React.js, JavaScript, Node.js, SQL, and Tailwind CSS, as well as interactive browser experiences using HTML5 game development.
               </p>
               <p>
-                My background includes experience in enterprise environments, which taught me the value of structured workflows, clear communication, and delivering reliable software.
+                My background in structured enterprise workflows helps me write maintainable code, communicate clearly, and ship reliable software across both SAP and modern web stacks.
               </p>
             </div>
           </div>
@@ -50,7 +50,7 @@ export function About() {
               >
                 <stat.icon className="w-10 h-10 text-[var(--brand)] icon-glow" />
                 <div>
-                  <h4 className="text-xl font-display font-bold">{stat.value}</h4>
+                  <h3 className="text-xl font-display font-bold">{stat.value}</h3>
                   <p className="text-sm text-[var(--text-muted)] mt-1">{stat.label}</p>
                 </div>
               </motion.div>

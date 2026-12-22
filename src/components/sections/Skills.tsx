@@ -13,13 +13,15 @@ import {
 } from 'lucide-react';
 
 const SKILLS = [
+  { name: 'SAP ABAP (SE11 / SE38 / SE80)', icon: Database, color: 'icon-api' },
+  { name: 'ALV Reports, TMG & Debugger', icon: Terminal, color: 'icon-ts' },
   { name: 'React.js', icon: Cpu, color: 'icon-react' },
   { name: 'JavaScript', icon: Terminal, color: 'icon-js' },
-  { name: 'TypeScript', icon: FileCode2, color: 'icon-ts' },
+  { name: 'Node.js & SQL', icon: Database, color: 'icon-api' },
   { name: 'Tailwind CSS', icon: Layout, color: 'icon-tailwind' },
-  { name: 'HTML5 & CSS3', icon: Layers, color: 'text-orange-500 icon-glow' },
+  { name: 'HTML5 Game Dev', icon: Layers, color: 'text-orange-500 icon-glow' },
+  { name: 'TypeScript', icon: FileCode2, color: 'icon-ts' },
   { name: 'Git & GitHub', icon: GitBranch, color: 'icon-github' },
-  { name: 'REST APIs', icon: Database, color: 'icon-api' },
   { name: 'Figma & UI', icon: PenTool, color: 'text-pink-500 icon-glow' },
   { name: 'Prompt Engineering', icon: BrainCircuit, color: 'text-indigo-500 icon-glow' },
 ];
@@ -36,10 +38,10 @@ export function Skills() {
           viewport={{ once: true }}
           className="text-center max-w-2xl mx-auto mb-16 space-y-4"
         >
-          <h3 className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">Expertise</h3>
+          <p className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">Expertise</p>
           <h2 className="text-3xl md:text-5xl font-display font-bold">My Technical Arsenal</h2>
           <p className="text-[var(--text-muted)] text-lg">
-            A comprehensive toolkit that enables me to build robust, scalable, and visually stunning applications.
+            Enterprise SAP ABAP development paired with modern full-stack web technologies built in Jabalpur, Madhya Pradesh.
           </p>
         </motion.div>
 
@@ -56,7 +58,7 @@ export function Skills() {
                 <div className={`p-4 rounded-full bg-[var(--muted)] group-hover:bg-[var(--bg)] transition-colors ${skill.color} icon-glow`}>
                   <skill.icon className="w-8 h-8" />
                 </div>
-                <h4 className="font-medium text-sm md:text-base">{skill.name}</h4>
+                <h3 className="font-medium text-sm md:text-base">{skill.name}</h3>
               </motion.div>
             </Tilt>
           ))}

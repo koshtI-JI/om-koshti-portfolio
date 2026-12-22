@@ -37,7 +37,7 @@ const ProjectModal = ({ project, onClose }: { project: typeof PROJECTS[0], onClo
               <motion.img 
                 layoutId={`project-image-${project.id}`}
                 src={project.image} 
-                alt={project.title}
+                alt={`${project.title} — ${project.category} project built with ${project.tech.slice(0, 3).join(', ')}`}
                 loading="lazy"
                 className="w-full h-full object-cover"
               />
@@ -158,7 +158,7 @@ const ProjectModal = ({ project, onClose }: { project: typeof PROJECTS[0], onClo
   );
 };
 
-export function Projects() {
+export function Projects({ asPageHeading = false }: { asPageHeading?: boolean }) {
   const [filter, setFilter] = useState('All');
   const [selectedProject, setSelectedProject] = useState<typeof PROJECTS[0] | null>(null);
   
@@ -190,8 +190,12 @@ export function Projects() {
             viewport={{ once: true }}
             className="space-y-4"
           >
-            <h3 className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">Selected Work</h3>
-            <h2 className="text-3xl md:text-5xl font-display font-bold">Featured Projects</h2>
+            <p className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">Selected Work</p>
+            {asPageHeading ? (
+              <h1 className="text-3xl md:text-5xl font-display font-bold">Featured Projects</h1>
+            ) : (
+              <h2 className="text-3xl md:text-5xl font-display font-bold">Featured Projects</h2>
+            )}
           </motion.div>
           
           <motion.div 
@@ -239,7 +243,7 @@ export function Projects() {
                 <motion.img 
                   layoutId={`project-image-${project.id}`}
                   src={project.image} 
-                  alt={project.title}
+                  alt={`${project.title} — ${project.category} project built with ${project.tech.slice(0, 3).join(', ')}`}
                   loading="lazy"
                   className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-[1.5s] ease-[0.16,1,0.3,1]"
                 />

@@ -11,7 +11,7 @@ export function Certifications() {
           viewport={{ once: true }}
           className="mb-12 space-y-4"
         >
-          <h3 className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">Continuous Learning</h3>
+          <p className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">Continuous Learning</p>
           <h2 className="text-3xl md:text-5xl font-display font-bold">Certifications</h2>
         </motion.div>
 

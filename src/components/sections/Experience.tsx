@@ -21,7 +21,7 @@ export function Experience() {
           viewport={{ once: true }}
           className="mb-16 space-y-4 text-center md:text-left"
         >
-          <h3 className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">Journey</h3>
+          <p className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">Journey</p>
           <h2 className="text-3xl md:text-5xl font-display font-bold">Experience & Education</h2>
         </motion.div>
 
@@ -51,7 +51,7 @@ export function Experience() {
                         </div>
                         <img 
                           src={item.logo} 
-                          alt={item.company} 
+                          alt={`${item.company} logo — ${item.title}`} 
                           loading="lazy"
                           className="w-full h-full object-contain p-1 z-10 bg-white dark:bg-transparent relative" 
                           onError={(e) => {

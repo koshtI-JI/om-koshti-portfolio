@@ -31,7 +31,7 @@ export function CodingProfiles() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <h3 className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase mb-2">The Value Proposition</h3>
+            <p className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase mb-2">The Value Proposition</p>
             <h2 className="text-3xl md:text-4xl font-display font-bold">Why Hire Me?</h2>
             <p className="text-[var(--text-muted)] mt-4 text-lg">
               I bring a disciplined engineering mindset combined with a sharp eye for design. Here is what I prioritize in every project:
@@ -64,7 +64,7 @@ export function CodingProfiles() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <h3 className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase mb-2">Code & Algorithms</h3>
+            <p className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase mb-2">Code & Algorithms</p>
             <h2 className="text-3xl md:text-4xl font-display font-bold">Developer Presence</h2>
           </motion.div>
 
@@ -77,10 +77,10 @@ export function CodingProfiles() {
             <a href="https://github.com/koshtI-JI" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 mb-6 pb-6 border-b border-[var(--border)] group focus:ring-2 focus:ring-brand focus:outline-none rounded-lg p-2 -ml-2 hover:bg-[var(--muted)] transition-colors cursor-pointer">
               <Github className="w-8 h-8 group-hover:text-[var(--brand)] transition-colors" />
               <div>
-                <h4 className="font-bold text-lg flex items-center gap-2 group-hover:text-[var(--brand)] transition-colors">
+                <h3 className="font-bold text-lg flex items-center gap-2 group-hover:text-[var(--brand)] transition-colors">
                   koshtI-JI
                   <ExternalLink className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity" />
-                </h4>
+                </h3>
                 <p className="text-[var(--text-muted)] text-sm">Open Source Contributions</p>
               </div>
             </a>

@@ -20,7 +20,7 @@ export function DevelopmentProcess() {
           viewport={{ once: true }}
           className="mb-16 space-y-4"
         >
-          <h3 className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">Methodology</h3>
+          <p className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">Methodology</p>
           <h2 className="text-3xl md:text-5xl font-display font-bold">The Engineering Process</h2>
           <p className="text-[var(--text-muted)] text-lg max-w-2xl mx-auto">
             A systematic approach to building production-ready applications, ensuring quality from initial concept to final deployment.
@@ -49,7 +49,7 @@ export function DevelopmentProcess() {
                 </div>
               </div>
               
-              <h4 className="font-bold text-sm">{step.title}</h4>
+              <h3 className="font-bold text-sm">{step.title}</h3>
               <p className="text-xs text-[var(--text-muted)]">{step.desc}</p>
             </motion.div>
           ))}

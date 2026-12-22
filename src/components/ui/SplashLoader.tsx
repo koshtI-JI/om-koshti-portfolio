@@ -33,14 +33,14 @@ export function SplashLoader({ onComplete }: { onComplete: () => void }) {
       <div className="relative z-10 flex flex-col items-center">
         {/* Name Reveal */}
         <div className="overflow-hidden mb-8">
-          <motion.h1
+          <motion.p
             initial={{ y: '100%' }}
             animate={{ y: 0 }}
             transition={{ duration: 1, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
             className="text-5xl md:text-7xl font-display font-bold tracking-tight"
           >
             OM KOSHTI
-          </motion.h1>
+          </motion.p>
         </div>
 
         {/* Subtext Reveal */}

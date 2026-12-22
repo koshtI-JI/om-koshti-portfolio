@@ -14,7 +14,7 @@ export function Contact() {
           viewport={{ once: true }}
           className="text-center max-w-2xl mx-auto mb-16 space-y-4"
         >
-          <h3 className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">Get in touch</h3>
+          <p className="text-[var(--brand)] font-medium tracking-wider text-sm uppercase">Get in touch</p>
           <h2 className="text-3xl md:text-5xl font-display font-bold">Let's build something amazing together.</h2>
         </motion.div>
 

@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://omkoshti.dev/sitemap.xml
+
+Sitemap: https://om-koshti-portfolio.vercel.app/sitemap.xml

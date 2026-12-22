@@ -4,7 +4,7 @@ import { AnimatedText } from '../ui/AnimatedText';
 import { MagneticButton } from '../ui/MagneticButton';
 import { useEffect, useState, useRef } from 'react';
 
-const roles = ["React Engineer", "Frontend Developer", "AI-Assisted Development"];
+const roles = ["SAP ABAP Developer", "React.js Developer", "Frontend Engineer"];
 
 export function Hero() {
   const [roleIndex, setRoleIndex] = useState(0);
@@ -51,7 +51,7 @@ export function Hero() {
           </motion.div>
 
           <div className="space-y-2">
-            <h2 className="text-xl md:text-2xl font-medium text-[var(--text-muted)]">Hello, I'm</h2>
+            <p className="text-xl md:text-2xl font-medium text-[var(--text-muted)]">Hello, I'm</p>
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-display font-bold tracking-tighter">
               Om Koshti
             </h1>
@@ -70,7 +70,7 @@ export function Hero() {
           </div>
 
           <AnimatedText 
-            text="I build scalable React applications and leverage AI Prompt Engineering to ship faster. I use AI for engineering productivity, not as a replacement for technical rigor."
+            text="SAP ABAP & React.js Developer based in Jabalpur, Madhya Pradesh. I build reliable enterprise SAP programs and scalable modern web applications."
             className="text-[var(--text-muted)] text-lg max-w-lg leading-relaxed"
           />
 
@@ -115,7 +115,7 @@ export function Hero() {
              <div className="absolute inset-0 bg-gradient-to-tr from-[var(--brand)]/20 to-purple-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-20 mix-blend-overlay pointer-events-none"></div>
              <img 
                src="https://avatars.githubusercontent.com/koshtI-JI" 
-               alt="Om Koshti" 
+               alt="Om Koshti, SAP ABAP and React.js Developer based in Jabalpur, Madhya Pradesh" 
                fetchPriority="high"
                decoding="async"
                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale-[20%] group-hover:grayscale-0 relative z-10"
